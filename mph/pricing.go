@@ -85,6 +85,8 @@ const (
 	LineRepricingCodeMedicarePercent   LineRepricingCode = "MPT"
 	LineRepricingCodeMedicareNoOutlier LineRepricingCode = "MNO"
 	LineRepricingCodeSyntheticMedicare LineRepricingCode = "SYN"
+	LineRepricingCodeMedicaid          LineRepricingCode = "MCD"
+	LineRepricingCodeMedicaidPercent   LineRepricingCode = "MCP"
 	LineRepricingCodeBilledPercent     LineRepricingCode = "BIL"
 	LineRepricingCodeFeeSchedule       LineRepricingCode = "FSC"
 	LineRepricingCodePerDiem           LineRepricingCode = "PDM"
@@ -125,6 +127,8 @@ var (
 		LineRepricingCodeMedicarePercent:       {},
 		LineRepricingCodeMedicareNoOutlier:     {},
 		LineRepricingCodeSyntheticMedicare:     {},
+		LineRepricingCodeMedicaid:              {},
+		LineRepricingCodeMedicaidPercent:       {},
 		LineRepricingCodeBilledPercent:         {},
 		LineRepricingCodeFeeSchedule:           {},
 		LineRepricingCodePerDiem:               {},
