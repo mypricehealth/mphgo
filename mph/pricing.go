@@ -152,6 +152,7 @@ const (
 )
 
 const (
+	MedicareSourceABATherapy             MedicareSource = "ABA Therapy"
 	MedicareSourceAmbulance              MedicareSource = "AmbulanceFS"
 	MedicareSourceAnesthesia             MedicareSource = "AnesthesiaFS"
 	MedicareSourceASC                    MedicareSource = "ASC pricer"
@@ -166,6 +167,7 @@ const (
 	MedicareSourceEstimateByStateCode    MedicareSource = "StateCode"
 	MedicareSourceEstimateByStateOnly    MedicareSource = "StateOnly"
 	MedicareSourceEstimateByUnknown      MedicareSource = "Unknown"
+	MedicareSourceHCodes                 MedicareSource = "H Code"
 	MedicareSourceInpatient              MedicareSource = "IPPS"
 	MedicareSourceLabs                   MedicareSource = "LabsFS"
 	MedicareSourceMPFS                   MedicareSource = "MPFS"
@@ -173,10 +175,12 @@ const (
 	MedicareSourceManualPricing          MedicareSource = "Manual Pricing"
 	MedicareSourceSNF                    MedicareSource = "SNF PPS"
 	MedicareSourceSynthetic              MedicareSource = "Synthetic Medicare"
+	MedicareSourceVaccines               MedicareSource = "Vaccine"
 )
 
 var (
 	MedicareSources = map[MedicareSource]struct{}{
+		MedicareSourceABATherapy:             {},
 		MedicareSourceAmbulance:              {},
 		MedicareSourceAnesthesia:             {},
 		MedicareSourceASC:                    {},
@@ -191,6 +195,7 @@ var (
 		MedicareSourceEstimateByStateCode:    {},
 		MedicareSourceEstimateByStateOnly:    {},
 		MedicareSourceEstimateByUnknown:      {},
+		MedicareSourceHCodes:                 {},
 		MedicareSourceInpatient:              {},
 		MedicareSourceLabs:                   {},
 		MedicareSourceMPFS:                   {},
@@ -198,6 +203,7 @@ var (
 		MedicareSourceManualPricing:          {},
 		MedicareSourceSNF:                    {},
 		MedicareSourceSynthetic:              {},
+		MedicareSourceVaccines:               {},
 	}
 )
 
